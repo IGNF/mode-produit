@@ -1589,7 +1589,7 @@
     "slug": "junn",
     "nom": "JUNN",
     "offre": "Aide à la décision",
-    "promesse": "Déployer les jumeaux numériques en France pour inventer l'avenir des territoires",
+    "promesse": "Déployer les jumeaux numériques de territoire en France",
     "propositionValeur": "Construire un socle technologique commun, ouvert et souverain, facilitant le déploiement de jumeaux numériques de territoires, au service d'un écosystème d'acteurs élargi (collectivités, industriels, instituts) contribuant à cadrer les services numériques mutualisés, via la déclinaison de cas d’usage métier.",
     "problemes": "- Coût d'entrée et de maintien des jumeaux numériques trop important aujourd'hui pour être généralisés.\n- Filière industrielle française autour des jumeaux numériques de territoire naissante mais non structurée.\n- Offre de services de modélisation et de simulation des territoires discontinue d'un point de vue géographique et fonctionnel.",
     "solutions": "Un socle technologique logiciel et de données commun, open source, opéré dans une plateforme pour mutualiser les outils de développement et faciliter la construction de jumeaux numériques de territoires.",
@@ -1602,7 +1602,7 @@
     "contact": "contact@junn-france.fr",
     "raci": null,
     "budget": "40M€",
-    "derniereMiseAJour": "10-11-2026",
+    "derniereMiseAJour": "04-12-2026",
     "derniereMiseAJourPar": "quentin.houery",
     "vision5ans": "Dans 5 ans, le socle technique et la plateforme JUNN seront opérés par un nouvel opérateur économique.\nDes suites de services (données, logiciels) seront offerts pour traiter différents cas d'usages, services opérés tant par l'opérateur pour la partie socle que par des parties prenantes externes pour les parties métiers, ces suites de services permettront à des écosystèmes d'acteurs locaux de modéliser et de simuler des phénomènes complexes sur leur territoire.\nLe socle JUNN aura étoffé son périmètre fonctionnel et pourra constituer de facto en une alternative fiable, souveraine, open-source à des solutions de jumeaux numériques commerciales du marché.\nLe modèle économique de la plateforme sera en train de se consolider : des acteurs économiques tireront partie du socle technique JUNN pour créer de la valeur pour leurs utilisateurs (collectivités, gestionnaires d'infrastructures, autres filières métiers) et une partie de cette valeur économique crée financera l'exploitation et le développement du socle JUNN. La filière économique des jumeaux numériques de territoire française sera en train de se structurer pour accroitre l'offre de service, sa valeur économique et son impact.",
     "ciblesPrioritaires": "Collectivités, services déconcentrés, éditeurs de solutions numériques, laboratoires de recherche, établissements publics et directions d'administrations centrales",
@@ -1690,8 +1690,8 @@
         "nom": "Sonia Fernandes",
         "photo": null,
         "fonction": "UX/UI Designer",
-        "service": null,
-        "mail": "sonia.@ign.fr"
+        "service": "DIRCOM",
+        "mail": "sonia.fernandes@ign.fr"
       }
     ],
     "accompagneModeProduit": false,
